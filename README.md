@@ -1,2 +1,5 @@
-# codeaibc-wajdan-school
-school by Wajdan Hussain
+# school
+
+Built by **Wajdan Hussain** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/wajdan/school/
